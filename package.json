@@ -1,0 +1,23 @@
+{
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "cap:build": "npm run build && npx cap sync",
+        "cap:android": "npm run build && npx cap sync android",
+        "cap:open": "npx cap open android"
+    },
+    "devDependencies": {
+        "axios": "^1.1.2",
+        "laravel-vite-plugin": "^0.7.2",
+        "lodash": "^4.17.19",
+        "postcss": "^8.1.14",
+        "typescript": "^5.0.0",
+        "vite": "^4.0.0"
+    },
+    "dependencies": {
+        "@capacitor/android": "^5.4.0",
+        "@capacitor/cli": "^5.4.0",
+        "@capacitor/core": "^5.4.0"
+    }
+}

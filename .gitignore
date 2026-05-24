@@ -1,0 +1,42 @@
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Android/Capacitor
+android/app/build/
+android/.gradle/
+android/local.properties
+android/*.jks
+android/*.keystore
+dist/
+.DS_Store
+
+# IDE
+*.log
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Capacitor
+capacitor.lock.json
